@@ -1,0 +1,20 @@
+#!name=Gmail 去广告
+#!desc=拦截 iOS 版 Gmail 推广/社交/收件箱中的原生广告、广告素材图片及广告曝光/交互统计请求，不影响正常邮件收发与 Google 账号存储空间显示。
+#!category=去广告
+#!system=ios
+
+[URL Rewrite]
+# Gmail 广告前端接口（Protobuf：下发广告列表/HTML 创意、广告位配置及遥测上报）
+^https:\/\/mail\.google\.com\/mail\/adsfe\/ - reject-200
+
+# Gmail 广告创意图片（JPEG/PNG）
+^https:\/\/ci\d*\.googleusercontent\.com\/ads_fe\/ - reject-img
+
+# Google 广告曝光打点
+^https:\/\/www\.google\.com\/pagead\/adview\b - reject-200
+
+# Google 广告交互打点（GIF）
+^https:\/\/www\.google\.com\/pagead\/interaction\/ - reject-img
+
+[MITM]
+hostname = %APPEND% mail.google.com, ci*.googleusercontent.com, www.google.com

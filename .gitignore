@@ -1,0 +1,12 @@
+# Network captures (may contain OAuth tokens, cookies, and personal data)
+*.har
+*.chls
+*.chlsj
+*.pcap
+*.pcapng
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
