@@ -1,4 +1,4 @@
-# Gmail 去广告（Loon / Surge / Quantumult X / Shadowrocket）
+# Gmail 去广告（Loon / Surge / Quantumult X / Shadowrocket / Stash / Egern）
 
 直接在接口层拦截 iOS 版 Gmail 应用内的推广/社交/收件箱原生广告、广告图片素材与广告追踪打点，不留空白占位，同时保留正常的邮件同步和 Google 账号存储空间显示功能。
 
@@ -14,6 +14,10 @@ Gmail-Remove-Ads-iOS/
 │   └── Gmail_Remove_Ads.sgmodule     # Surge 模块
 ├── QuantumultX/
 │   └── Gmail_Remove_Ads.conf         # Quantumult X 重写规则
+├── Stash/
+│   └── Gmail_Remove_Ads.stoverride   # Stash 覆写
+├── Egern/
+│   └── Gmail_Remove_Ads.yaml         # Egern 模块
 ├── LICENSE
 └── README.md
 ```
@@ -51,10 +55,26 @@ https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads-iOS/main/Surge/Gmail_
 https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads-iOS/main/QuantumultX/Gmail_Remove_Ads.conf
 ```
 
+### Stash
+
+- **一键导入**：[点击导入到 Stash](https://link.stash.ws/install-override/raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads-iOS/main/Stash/Gmail_Remove_Ads.stoverride)
+- **覆写链接**：
+  ```text
+  https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads-iOS/main/Stash/Gmail_Remove_Ads.stoverride
+  ```
+
+### Egern
+
+在 **模块（Modules）** 中导入：
+
+```text
+https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads-iOS/main/Egern/Gmail_Remove_Ads.yaml
+```
+
 ## 使用说明
 
 1. 确保已在对应客户端中开启 **MITM** 功能，并已安装、信任根证书。
-2. 启用插件/模块后，请**彻底划掉 Gmail 后台并重新打开**（或下拉刷新）。Gmail 会在本地缓存此前已拉取的广告，冷启动后即可生效。
+2. 启用插件/模块后，请**彻底划掉 Gmail 后台并重新打开**（或下拉刷新）。如果启用后仍看到之前的旧广告（但图片已无法加载且不再更新），属于 Gmail 本地缓存——手动隐藏/删除这些旧广告（或退出账号重登 / 卸载重装 Gmail）即可清掉缓存，后续不会再刷出新广告。
 3. 如在旧版本或特定区域发现新的广告域名/路径，欢迎提 Issue 或 PR（**提交前请务必脱敏，不要上传包含 Cookie 或 OAuth Token 的原始 `.har` 抓包文件**）。
 
 ## 规则说明

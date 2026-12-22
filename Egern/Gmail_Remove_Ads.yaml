@@ -1,0 +1,21 @@
+name: Gmail 去广告
+description: 拦截 iOS 版 Gmail 推广/社交/收件箱中的原生广告、广告素材图片及广告曝光/交互统计请求，不影响正常邮件收发与 Google 账号存储空间显示。
+author: AmPlace
+homepage: https://github.com/AmPlace/Gmail-Remove-Ads-iOS
+
+url_rewrites:
+  - match: '^https://mail\.google\.com/mail/adsfe/'
+    location: 'http://reject-200/'
+  - match: '^https://ci\d*\.googleusercontent\.com/ads_fe/'
+    location: 'http://reject-img/'
+  - match: '^https://www\.google\.com/pagead/adview\b'
+    location: 'http://reject-200/'
+  - match: '^https://www\.google\.com/pagead/interaction/'
+    location: 'http://reject-img/'
+
+mitm:
+  enabled: true
+  hostnames:
+    - "mail.google.com"
+    - "ci*.googleusercontent.com"
+    - "www.google.com"
