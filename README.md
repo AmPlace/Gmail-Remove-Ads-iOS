@@ -1,4 +1,4 @@
-# Gmail 去广告（Loon / Surge / Quantumult X）
+# Gmail 去广告（Loon / Surge / Quantumult X / Shadowrocket）
 
 直接在接口层拦截 iOS 版 Gmail 应用内的推广/社交/收件箱原生广告、广告图片素材与广告追踪打点，不留空白占位，同时保留正常的邮件同步和 Google 账号存储空间显示功能。
 
@@ -7,7 +7,7 @@
 采用常见的多客户端通用命名与目录规范，方便后续在同一仓库扩展更多规则或脚本：
 
 ```text
-Gmail-Remove-Ads/
+Gmail-Remove-Ads-iOS/
 ├── Loon/
 │   └── Gmail_Remove_Ads.lpx          # Loon 插件
 ├── Surge/
@@ -29,18 +29,18 @@ Gmail-Remove-Ads/
 
 ### Loon
 
-- **一键导入**：[点击导入到 Loon](loon://import?plugin=https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads/main/Loon/Gmail_Remove_Ads.lpx)
+- **一键导入**：[点击导入到 Loon](loon://import?plugin=https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads-iOS/main/Loon/Gmail_Remove_Ads.lpx)
 - **订阅链接**：
   ```text
-  https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads/main/Loon/Gmail_Remove_Ads.lpx
+  https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads-iOS/main/Loon/Gmail_Remove_Ads.lpx
   ```
 
-### Surge
+### Surge / Shadowrocket
 
-在 **模块（Modules）** -> **安装新模块** 中填入：
+在 **Surge 模块（Modules）** -> **安装新模块**，或 **Shadowrocket 模块** 中直接填入：
 
 ```text
-https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads/main/Surge/Gmail_Remove_Ads.sgmodule
+https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads-iOS/main/Surge/Gmail_Remove_Ads.sgmodule
 ```
 
 ### Quantumult X
@@ -48,7 +48,7 @@ https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads/main/Surge/Gmail_Remo
 在 **重写（Rewrite）** -> **引用（Resource）** 中添加：
 
 ```text
-https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads/main/QuantumultX/Gmail_Remove_Ads.conf
+https://raw.githubusercontent.com/AmPlace/Gmail-Remove-Ads-iOS/main/QuantumultX/Gmail_Remove_Ads.conf
 ```
 
 ## 使用说明
